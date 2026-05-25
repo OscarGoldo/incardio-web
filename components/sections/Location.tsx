@@ -7,7 +7,6 @@ const PHONE = "+58 291 XXX XXXX";
 const WHATSAPP_NUMBER = "58291XXXXXXX";
 const EMAIL = "contacto@incardio.com.ve";
 
-const ADDRESS = "Av. Fuerzas Armadas, frente a Clínica Tierra Santa, Maturín, Estado Monagas";
 const MAPS_QUERY = "Clínica+Tierra+Santa,+Av+Fuerzas+Armadas,+Maturín,+Venezuela";
 const MAPS_LINK = `https://www.google.com/maps/search/?api=1&query=${MAPS_QUERY}`;
 

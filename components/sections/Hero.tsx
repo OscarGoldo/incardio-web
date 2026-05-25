@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { Calendar, Users, CheckCircle, Star, MessageCircle } from "lucide-react";
+import { Users, CheckCircle, Star, MessageCircle } from "lucide-react";
 import Button from "@/components/ui/Button";
 
 const WHATSAPP_NUMBER = "58291XXXXXXX"; // TODO: Reemplazar con número real de WhatsApp de Incardio
